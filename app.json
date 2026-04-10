@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Lab_13_clean",
+    "slug": "Lab_13_clean",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "edgeToEdgeEnabled": true
+    }
+  }
+}
